@@ -1,25 +1,18 @@
-import "leaflet/dist/leaflet.css";
-import L from "leaflet";
+import './style.css'; 
+import { initMap } from './modules/map.js';
+import { addLegend } from './modules/legend.js';
+import { addTimeline } from './modules/timeline.js';
+import { initDeck } from "./modules/webglMap.js";
 
-const key = import.meta.env.VITE_MAP_KEY;
+// 1. Inicia o mapa de ruas (Leaflet)
+const map = initMap();
 
-const bounds = [
-  [-16.05, -48.25], // sudoeste
-  [-15.45, -47.30]  // nordeste
-];
+// 2. Inicia o Deck.gl acoplado diretamente ao mapa Leaflet
+// 🔥 CORREÇÃO: Passamos o map para dentro do deck!
+initDeck(map);
 
+// 3. Adiciona a legenda de cores no cantinho
+addLegend(map);
 
-const map = L.map('map', {
-  minZoom: 11,
-  maxBounds: bounds,
-  maxBoundsViscosity: 1.0
-}).setView([-15.78, -47.93], 11);
-
-
-L.tileLayer(`https://api.maptiler.com/maps/streets/{z}/{x}/{y}.png?key=${key}`, {
-  tileSize: 512,
-  zoomOffset: -1,
-  attribution:
-    '<a href="https://www.maptiler.com/copyright/" target="_blank">&copy; MapTiler</a> ' +
-    '<a href="https://www.openstreetmap.org/copyright">&copy; OpenStreetMap contributors</a>'
-}).addTo(map);
+// 4. Inicia a Linha do Tempo (Ela mesma já cuida de puxar o heatmap!)
+addTimeline(map);

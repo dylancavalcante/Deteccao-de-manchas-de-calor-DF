@@ -1,0 +1,21 @@
+#map {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+#deck-container {
+  background: transparent;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* importante pra não travar o Leaflet */
+  z-index: 10;
+}
+
+#deck-container canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

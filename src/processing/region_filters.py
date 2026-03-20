@@ -1,11 +1,10 @@
 import ee
 
 def get_distrito_federal():
-
-    br_states = ee.FeatureCollection("FAO/GAUL/2015/level1")
-
-    df = br_states.filter(
+    todas_as_regioes = ee.FeatureCollection("FAO/GAUL/2015/level1")
+    df = todas_as_regioes.filter(ee.Filter.And(
+        ee.Filter.eq("ADM0_NAME", "Brazil"),
         ee.Filter.eq("ADM1_NAME", "Distrito Federal")
-    )
-
+    ))
+    
     return df
