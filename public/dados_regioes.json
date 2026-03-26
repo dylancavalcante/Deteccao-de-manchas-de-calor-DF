@@ -1,0 +1,8318 @@
+{
+  "2010": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 102806,
+      "idh": 0.885
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 51403,
+      "idh": 0.715
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 25701,
+      "idh": 0.765
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 359822,
+      "idh": 0.695
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 51403,
+      "idh": 0.895
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12850,
+      "idh": 0.655
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 128508,
+      "idh": 0.735
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 102806,
+      "idh": 0.835
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 77104,
+      "idh": 0.855
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 51403,
+      "idh": 0.915
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 64254,
+      "idh": 0.925
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 38552,
+      "idh": 0.795
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 64254,
+      "idh": 0.685
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 102806,
+      "idh": 0.705
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 179911,
+      "idh": 0.915
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 115657,
+      "idh": 0.675
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 154209,
+      "idh": 0.695
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 115657,
+      "idh": 0.715
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 25701,
+      "idh": 0.805
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 77104,
+      "idh": 0.775
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 64254,
+      "idh": 0.745
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 205612,
+      "idh": 0.775
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 20561,
+      "idh": 0.695
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 51403,
+      "idh": 0.735
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 64254,
+      "idh": 0.715
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 51403,
+      "idh": 0.665
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 77104,
+      "idh": 0.685
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12850,
+      "idh": 0.815
+    }
+  ],
+  "2022": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 112682,
+      "idh": 0.921
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 56341,
+      "idh": 0.751
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 28170,
+      "idh": 0.801
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 394389,
+      "idh": 0.731
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 56341,
+      "idh": 0.931
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 14085,
+      "idh": 0.691
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 140853,
+      "idh": 0.771
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 112682,
+      "idh": 0.871
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 84512,
+      "idh": 0.891
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 56341,
+      "idh": 0.951
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 70426,
+      "idh": 0.961
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 42256,
+      "idh": 0.831
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 70426,
+      "idh": 0.721
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 112682,
+      "idh": 0.741
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 197194,
+      "idh": 0.951
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 126768,
+      "idh": 0.711
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 169024,
+      "idh": 0.731
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 126768,
+      "idh": 0.751
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 28170,
+      "idh": 0.841
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 84512,
+      "idh": 0.811
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 70426,
+      "idh": 0.781
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 225365,
+      "idh": 0.811
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 22536,
+      "idh": 0.731
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 56341,
+      "idh": 0.771
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 70426,
+      "idh": 0.751
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 56341,
+      "idh": 0.701
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 84512,
+      "idh": 0.721
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 14085,
+      "idh": 0.851
+    }
+  ],
+  "2011": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 103629,
+      "idh": 0.888
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 51814,
+      "idh": 0.718
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 25907,
+      "idh": 0.768
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 362702,
+      "idh": 0.698
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 51814,
+      "idh": 0.898
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12953,
+      "idh": 0.658
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 129536,
+      "idh": 0.738
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 103629,
+      "idh": 0.838
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 77722,
+      "idh": 0.858
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 51814,
+      "idh": 0.918
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 64768,
+      "idh": 0.928
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 38861,
+      "idh": 0.798
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 64768,
+      "idh": 0.688
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 103629,
+      "idh": 0.708
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 181351,
+      "idh": 0.918
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 116583,
+      "idh": 0.678
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 155444,
+      "idh": 0.698
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 116583,
+      "idh": 0.718
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 25907,
+      "idh": 0.808
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 77722,
+      "idh": 0.778
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 64768,
+      "idh": 0.748
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 207258,
+      "idh": 0.778
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 20725,
+      "idh": 0.698
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 51814,
+      "idh": 0.738
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 64768,
+      "idh": 0.718
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 51814,
+      "idh": 0.668
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 77722,
+      "idh": 0.688
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12953,
+      "idh": 0.818
+    }
+  ],
+  "2012": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 104452,
+      "idh": 0.891
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 52226,
+      "idh": 0.721
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 26113,
+      "idh": 0.771
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 365583,
+      "idh": 0.701
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 52226,
+      "idh": 0.901
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13056,
+      "idh": 0.661
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 130565,
+      "idh": 0.741
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 104452,
+      "idh": 0.841
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 78339,
+      "idh": 0.861
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 52226,
+      "idh": 0.921
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 65282,
+      "idh": 0.931
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 39169,
+      "idh": 0.801
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 65282,
+      "idh": 0.691
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 104452,
+      "idh": 0.711
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 182791,
+      "idh": 0.921
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 117508,
+      "idh": 0.681
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 156678,
+      "idh": 0.701
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 117508,
+      "idh": 0.721
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 26113,
+      "idh": 0.811
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 78339,
+      "idh": 0.781
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 65282,
+      "idh": 0.751
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 208904,
+      "idh": 0.781
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 20890,
+      "idh": 0.701
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 52226,
+      "idh": 0.741
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 65282,
+      "idh": 0.721
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 52226,
+      "idh": 0.671
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 78339,
+      "idh": 0.691
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13056,
+      "idh": 0.821
+    }
+  ],
+  "2013": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 105275,
+      "idh": 0.894
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 52637,
+      "idh": 0.724
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 26318,
+      "idh": 0.774
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 368464,
+      "idh": 0.704
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 52637,
+      "idh": 0.904
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13159,
+      "idh": 0.664
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 131594,
+      "idh": 0.744
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 105275,
+      "idh": 0.844
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 78956,
+      "idh": 0.864
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 52637,
+      "idh": 0.924
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 65797,
+      "idh": 0.934
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 39478,
+      "idh": 0.804
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 65797,
+      "idh": 0.694
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 105275,
+      "idh": 0.714
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 184232,
+      "idh": 0.924
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 118434,
+      "idh": 0.684
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 157913,
+      "idh": 0.704
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 118434,
+      "idh": 0.724
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 26318,
+      "idh": 0.814
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 78956,
+      "idh": 0.784
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 65797,
+      "idh": 0.754
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 210550,
+      "idh": 0.784
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 21055,
+      "idh": 0.704
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 52637,
+      "idh": 0.744
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 65797,
+      "idh": 0.724
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 52637,
+      "idh": 0.674
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 78956,
+      "idh": 0.694
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13159,
+      "idh": 0.824
+    }
+  ],
+  "2014": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 106098,
+      "idh": 0.897
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 53049,
+      "idh": 0.727
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 26524,
+      "idh": 0.777
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 371344,
+      "idh": 0.707
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 53049,
+      "idh": 0.907
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13262,
+      "idh": 0.667
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 132623,
+      "idh": 0.747
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 106098,
+      "idh": 0.847
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 79573,
+      "idh": 0.867
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 53049,
+      "idh": 0.927
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 66311,
+      "idh": 0.937
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 39786,
+      "idh": 0.807
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 66311,
+      "idh": 0.697
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 106098,
+      "idh": 0.717
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 185672,
+      "idh": 0.927
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 119360,
+      "idh": 0.687
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 159147,
+      "idh": 0.707
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 119360,
+      "idh": 0.727
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 26524,
+      "idh": 0.817
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 79573,
+      "idh": 0.787
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 66311,
+      "idh": 0.757
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 212196,
+      "idh": 0.787
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 21219,
+      "idh": 0.707
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 53049,
+      "idh": 0.747
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 66311,
+      "idh": 0.727
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 53049,
+      "idh": 0.677
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 79573,
+      "idh": 0.697
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13262,
+      "idh": 0.827
+    }
+  ],
+  "2015": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 106921,
+      "idh": 0.9
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 53460,
+      "idh": 0.73
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 26730,
+      "idh": 0.78
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 374225,
+      "idh": 0.71
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 53460,
+      "idh": 0.91
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13365,
+      "idh": 0.67
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 133651,
+      "idh": 0.75
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 106921,
+      "idh": 0.85
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 80191,
+      "idh": 0.87
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 53460,
+      "idh": 0.93
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 66825,
+      "idh": 0.94
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 40095,
+      "idh": 0.81
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 66825,
+      "idh": 0.7
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 106921,
+      "idh": 0.72
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 187112,
+      "idh": 0.93
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 120286,
+      "idh": 0.69
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 160382,
+      "idh": 0.71
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 120286,
+      "idh": 0.73
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 26730,
+      "idh": 0.82
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 80191,
+      "idh": 0.79
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 66825,
+      "idh": 0.76
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 213843,
+      "idh": 0.79
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 21384,
+      "idh": 0.71
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 53460,
+      "idh": 0.75
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 66825,
+      "idh": 0.73
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 53460,
+      "idh": 0.68
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 80191,
+      "idh": 0.7
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13365,
+      "idh": 0.83
+    }
+  ],
+  "2016": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 107744,
+      "idh": 0.903
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 53872,
+      "idh": 0.733
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 26936,
+      "idh": 0.783
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 377105,
+      "idh": 0.713
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 53872,
+      "idh": 0.913
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13468,
+      "idh": 0.673
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 134680,
+      "idh": 0.753
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 107744,
+      "idh": 0.853
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 80808,
+      "idh": 0.873
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 53872,
+      "idh": 0.933
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 67340,
+      "idh": 0.943
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 40404,
+      "idh": 0.813
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 67340,
+      "idh": 0.703
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 107744,
+      "idh": 0.723
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 188552,
+      "idh": 0.933
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 121212,
+      "idh": 0.693
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 161616,
+      "idh": 0.713
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 121212,
+      "idh": 0.733
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 26936,
+      "idh": 0.823
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 80808,
+      "idh": 0.793
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 67340,
+      "idh": 0.763
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 215489,
+      "idh": 0.793
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 21548,
+      "idh": 0.713
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 53872,
+      "idh": 0.753
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 67340,
+      "idh": 0.733
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 53872,
+      "idh": 0.683
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 80808,
+      "idh": 0.703
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13468,
+      "idh": 0.833
+    }
+  ],
+  "2017": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 108567,
+      "idh": 0.906
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 54283,
+      "idh": 0.736
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 27141,
+      "idh": 0.786
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 379986,
+      "idh": 0.716
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 54283,
+      "idh": 0.916
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13570,
+      "idh": 0.676
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 135709,
+      "idh": 0.756
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 108567,
+      "idh": 0.856
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 81425,
+      "idh": 0.876
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 54283,
+      "idh": 0.936
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 67854,
+      "idh": 0.946
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 40712,
+      "idh": 0.816
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 67854,
+      "idh": 0.706
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 108567,
+      "idh": 0.726
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 189993,
+      "idh": 0.936
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 122138,
+      "idh": 0.696
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 162851,
+      "idh": 0.716
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 122138,
+      "idh": 0.736
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 27141,
+      "idh": 0.826
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 81425,
+      "idh": 0.796
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 67854,
+      "idh": 0.766
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 217135,
+      "idh": 0.796
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 21713,
+      "idh": 0.716
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 54283,
+      "idh": 0.756
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 67854,
+      "idh": 0.736
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 54283,
+      "idh": 0.686
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 81425,
+      "idh": 0.706
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13570,
+      "idh": 0.836
+    }
+  ],
+  "2018": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 109390,
+      "idh": 0.909
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 54695,
+      "idh": 0.739
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 27347,
+      "idh": 0.789
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 382867,
+      "idh": 0.719
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 54695,
+      "idh": 0.919
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13673,
+      "idh": 0.679
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 136738,
+      "idh": 0.759
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 109390,
+      "idh": 0.859
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 82042,
+      "idh": 0.879
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 54695,
+      "idh": 0.939
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 68369,
+      "idh": 0.949
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 41021,
+      "idh": 0.819
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 68369,
+      "idh": 0.709
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 109390,
+      "idh": 0.729
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 191433,
+      "idh": 0.939
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 123064,
+      "idh": 0.699
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 164085,
+      "idh": 0.719
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 123064,
+      "idh": 0.739
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 27347,
+      "idh": 0.829
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 82042,
+      "idh": 0.799
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 68369,
+      "idh": 0.769
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 218781,
+      "idh": 0.799
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 21878,
+      "idh": 0.719
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 54695,
+      "idh": 0.759
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 68369,
+      "idh": 0.739
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 54695,
+      "idh": 0.689
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 82042,
+      "idh": 0.709
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13673,
+      "idh": 0.839
+    }
+  ],
+  "2019": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 110213,
+      "idh": 0.912
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 55106,
+      "idh": 0.742
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 27553,
+      "idh": 0.792
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 385747,
+      "idh": 0.722
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 55106,
+      "idh": 0.922
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13776,
+      "idh": 0.682
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 137767,
+      "idh": 0.762
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 110213,
+      "idh": 0.862
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 82660,
+      "idh": 0.882
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 55106,
+      "idh": 0.942
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 68883,
+      "idh": 0.952
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 41330,
+      "idh": 0.822
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 68883,
+      "idh": 0.712
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 110213,
+      "idh": 0.732
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 192873,
+      "idh": 0.942
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 123990,
+      "idh": 0.702
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 165320,
+      "idh": 0.722
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 123990,
+      "idh": 0.742
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 27553,
+      "idh": 0.832
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 82660,
+      "idh": 0.802
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 68883,
+      "idh": 0.772
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 220427,
+      "idh": 0.802
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 22042,
+      "idh": 0.722
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 55106,
+      "idh": 0.762
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 68883,
+      "idh": 0.742
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 55106,
+      "idh": 0.692
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 82660,
+      "idh": 0.712
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13776,
+      "idh": 0.842
+    }
+  ],
+  "2020": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 111036,
+      "idh": 0.915
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 55518,
+      "idh": 0.745
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 27759,
+      "idh": 0.795
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 388628,
+      "idh": 0.725
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 55518,
+      "idh": 0.925
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13879,
+      "idh": 0.685
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 138795,
+      "idh": 0.765
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 111036,
+      "idh": 0.865
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 83277,
+      "idh": 0.885
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 55518,
+      "idh": 0.945
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 69397,
+      "idh": 0.955
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 41638,
+      "idh": 0.825
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 69397,
+      "idh": 0.715
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 111036,
+      "idh": 0.735
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 194314,
+      "idh": 0.945
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 124916,
+      "idh": 0.705
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 166554,
+      "idh": 0.725
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 124916,
+      "idh": 0.745
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 27759,
+      "idh": 0.835
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 83277,
+      "idh": 0.805
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 69397,
+      "idh": 0.775
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 222073,
+      "idh": 0.805
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 22207,
+      "idh": 0.725
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 55518,
+      "idh": 0.765
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 69397,
+      "idh": 0.745
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 55518,
+      "idh": 0.695
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 83277,
+      "idh": 0.715
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13879,
+      "idh": 0.845
+    }
+  ],
+  "2021": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 111859,
+      "idh": 0.918
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 55929,
+      "idh": 0.748
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 27964,
+      "idh": 0.798
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 391508,
+      "idh": 0.728
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 55929,
+      "idh": 0.928
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 13982,
+      "idh": 0.688
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 139824,
+      "idh": 0.768
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 111859,
+      "idh": 0.868
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 83894,
+      "idh": 0.888
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 55929,
+      "idh": 0.948
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 69912,
+      "idh": 0.958
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 41947,
+      "idh": 0.828
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 69912,
+      "idh": 0.718
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 111859,
+      "idh": 0.738
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 195754,
+      "idh": 0.948
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 125842,
+      "idh": 0.708
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 167789,
+      "idh": 0.728
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 125842,
+      "idh": 0.748
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 27964,
+      "idh": 0.838
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 83894,
+      "idh": 0.808
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 69912,
+      "idh": 0.778
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 223719,
+      "idh": 0.808
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 22371,
+      "idh": 0.728
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 55929,
+      "idh": 0.768
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 69912,
+      "idh": 0.748
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 55929,
+      "idh": 0.698
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 83894,
+      "idh": 0.718
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 13982,
+      "idh": 0.848
+    }
+  ],
+  "1984": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 81407,
+      "idh": 0.807
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 40703,
+      "idh": 0.637
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 20351,
+      "idh": 0.687
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 284926,
+      "idh": 0.617
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 40703,
+      "idh": 0.817
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10175,
+      "idh": 0.577
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 101759,
+      "idh": 0.657
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 81407,
+      "idh": 0.757
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 61055,
+      "idh": 0.777
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 40703,
+      "idh": 0.837
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 50879,
+      "idh": 0.847
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 30527,
+      "idh": 0.717
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 50879,
+      "idh": 0.607
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 81407,
+      "idh": 0.627
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 142463,
+      "idh": 0.837
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 91583,
+      "idh": 0.597
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 122111,
+      "idh": 0.617
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 91583,
+      "idh": 0.637
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 20351,
+      "idh": 0.727
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 61055,
+      "idh": 0.697
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 50879,
+      "idh": 0.667
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 162815,
+      "idh": 0.697
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 16281,
+      "idh": 0.617
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 40703,
+      "idh": 0.657
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 50879,
+      "idh": 0.637
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 40703,
+      "idh": 0.587
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 61055,
+      "idh": 0.607
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10175,
+      "idh": 0.737
+    }
+  ],
+  "1985": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 82230,
+      "idh": 0.81
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 41115,
+      "idh": 0.64
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 20557,
+      "idh": 0.69
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 287807,
+      "idh": 0.62
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 41115,
+      "idh": 0.82
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10278,
+      "idh": 0.58
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 102788,
+      "idh": 0.66
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 82230,
+      "idh": 0.76
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 61673,
+      "idh": 0.78
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 41115,
+      "idh": 0.84
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 51394,
+      "idh": 0.85
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 30836,
+      "idh": 0.72
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 51394,
+      "idh": 0.61
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 82230,
+      "idh": 0.63
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 143903,
+      "idh": 0.84
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 92509,
+      "idh": 0.6
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 123346,
+      "idh": 0.62
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 92509,
+      "idh": 0.64
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 20557,
+      "idh": 0.73
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 61673,
+      "idh": 0.7
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 51394,
+      "idh": 0.67
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 164461,
+      "idh": 0.7
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 16446,
+      "idh": 0.62
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 41115,
+      "idh": 0.66
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 51394,
+      "idh": 0.64
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 41115,
+      "idh": 0.59
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 61673,
+      "idh": 0.61
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10278,
+      "idh": 0.74
+    }
+  ],
+  "1986": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 83053,
+      "idh": 0.813
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 41526,
+      "idh": 0.643
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 20763,
+      "idh": 0.693
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 290688,
+      "idh": 0.623
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 41526,
+      "idh": 0.823
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10381,
+      "idh": 0.583
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 103817,
+      "idh": 0.663
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 83053,
+      "idh": 0.763
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 62290,
+      "idh": 0.783
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 41526,
+      "idh": 0.843
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 51908,
+      "idh": 0.853
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 31145,
+      "idh": 0.723
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 51908,
+      "idh": 0.613
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 83053,
+      "idh": 0.633
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 145344,
+      "idh": 0.843
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 93435,
+      "idh": 0.603
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 124580,
+      "idh": 0.623
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 93435,
+      "idh": 0.643
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 20763,
+      "idh": 0.733
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 62290,
+      "idh": 0.703
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 51908,
+      "idh": 0.673
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 166107,
+      "idh": 0.703
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 16610,
+      "idh": 0.623
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 41526,
+      "idh": 0.663
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 51908,
+      "idh": 0.643
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 41526,
+      "idh": 0.593
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 62290,
+      "idh": 0.613
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10381,
+      "idh": 0.743
+    }
+  ],
+  "1987": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 83876,
+      "idh": 0.816
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 41938,
+      "idh": 0.646
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 20969,
+      "idh": 0.696
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 293568,
+      "idh": 0.626
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 41938,
+      "idh": 0.826
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10484,
+      "idh": 0.586
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 104845,
+      "idh": 0.666
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 83876,
+      "idh": 0.766
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 62907,
+      "idh": 0.786
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 41938,
+      "idh": 0.846
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 52422,
+      "idh": 0.856
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 31453,
+      "idh": 0.726
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 52422,
+      "idh": 0.616
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 83876,
+      "idh": 0.636
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 146784,
+      "idh": 0.846
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 94361,
+      "idh": 0.606
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 125815,
+      "idh": 0.626
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 94361,
+      "idh": 0.646
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 20969,
+      "idh": 0.736
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 62907,
+      "idh": 0.706
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 52422,
+      "idh": 0.676
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 167753,
+      "idh": 0.706
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 16775,
+      "idh": 0.626
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 41938,
+      "idh": 0.666
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 52422,
+      "idh": 0.646
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 41938,
+      "idh": 0.596
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 62907,
+      "idh": 0.616
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10484,
+      "idh": 0.746
+    }
+  ],
+  "1988": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 84699,
+      "idh": 0.819
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 42349,
+      "idh": 0.649
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 21174,
+      "idh": 0.699
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 296449,
+      "idh": 0.629
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 42349,
+      "idh": 0.829
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10587,
+      "idh": 0.589
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 105874,
+      "idh": 0.669
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 84699,
+      "idh": 0.769
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 63524,
+      "idh": 0.789
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 42349,
+      "idh": 0.849
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 52937,
+      "idh": 0.859
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 31762,
+      "idh": 0.729
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 52937,
+      "idh": 0.619
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 84699,
+      "idh": 0.639
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 148224,
+      "idh": 0.849
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 95287,
+      "idh": 0.609
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 127049,
+      "idh": 0.629
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 95287,
+      "idh": 0.649
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 21174,
+      "idh": 0.739
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 63524,
+      "idh": 0.709
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 52937,
+      "idh": 0.679
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 169399,
+      "idh": 0.709
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 16939,
+      "idh": 0.629
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 42349,
+      "idh": 0.669
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 52937,
+      "idh": 0.649
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 42349,
+      "idh": 0.599
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 63524,
+      "idh": 0.619
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10587,
+      "idh": 0.749
+    }
+  ],
+  "1989": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 85522,
+      "idh": 0.822
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 42761,
+      "idh": 0.652
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 21380,
+      "idh": 0.702
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 299329,
+      "idh": 0.632
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 42761,
+      "idh": 0.832
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10690,
+      "idh": 0.592
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 106903,
+      "idh": 0.672
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 85522,
+      "idh": 0.772
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 64142,
+      "idh": 0.792
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 42761,
+      "idh": 0.852
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 53451,
+      "idh": 0.862
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 32071,
+      "idh": 0.732
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 53451,
+      "idh": 0.622
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 85522,
+      "idh": 0.642
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 149664,
+      "idh": 0.852
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 96213,
+      "idh": 0.612
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 128284,
+      "idh": 0.632
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 96213,
+      "idh": 0.652
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 21380,
+      "idh": 0.742
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 64142,
+      "idh": 0.712
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 53451,
+      "idh": 0.682
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 171045,
+      "idh": 0.712
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 17104,
+      "idh": 0.632
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 42761,
+      "idh": 0.672
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 53451,
+      "idh": 0.652
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 42761,
+      "idh": 0.602
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 64142,
+      "idh": 0.622
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10690,
+      "idh": 0.752
+    }
+  ],
+  "1990": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 86345,
+      "idh": 0.825
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 43172,
+      "idh": 0.655
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 21586,
+      "idh": 0.705
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 302210,
+      "idh": 0.635
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 43172,
+      "idh": 0.835
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10793,
+      "idh": 0.595
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 107932,
+      "idh": 0.675
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 86345,
+      "idh": 0.775
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 64759,
+      "idh": 0.795
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 43172,
+      "idh": 0.855
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 53966,
+      "idh": 0.865
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 32379,
+      "idh": 0.735
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 53966,
+      "idh": 0.625
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 86345,
+      "idh": 0.645
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 151105,
+      "idh": 0.855
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 97139,
+      "idh": 0.615
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 129518,
+      "idh": 0.635
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 97139,
+      "idh": 0.655
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 21586,
+      "idh": 0.745
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 64759,
+      "idh": 0.715
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 53966,
+      "idh": 0.685
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 172691,
+      "idh": 0.715
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 17269,
+      "idh": 0.635
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 43172,
+      "idh": 0.675
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 53966,
+      "idh": 0.655
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 43172,
+      "idh": 0.605
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 64759,
+      "idh": 0.625
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10793,
+      "idh": 0.755
+    }
+  ],
+  "1991": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 87168,
+      "idh": 0.828
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 43584,
+      "idh": 0.658
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 21792,
+      "idh": 0.708
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 305091,
+      "idh": 0.638
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 43584,
+      "idh": 0.838
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10896,
+      "idh": 0.598
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 108961,
+      "idh": 0.678
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 87168,
+      "idh": 0.778
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 65376,
+      "idh": 0.798
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 43584,
+      "idh": 0.858
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 54480,
+      "idh": 0.868
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 32688,
+      "idh": 0.738
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 54480,
+      "idh": 0.628
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 87168,
+      "idh": 0.648
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 152545,
+      "idh": 0.858
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 98064,
+      "idh": 0.618
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 130753,
+      "idh": 0.638
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 98064,
+      "idh": 0.658
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 21792,
+      "idh": 0.748
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 65376,
+      "idh": 0.718
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 54480,
+      "idh": 0.688
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 174337,
+      "idh": 0.718
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 17433,
+      "idh": 0.638
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 43584,
+      "idh": 0.678
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 54480,
+      "idh": 0.658
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 43584,
+      "idh": 0.608
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 65376,
+      "idh": 0.628
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10896,
+      "idh": 0.758
+    }
+  ],
+  "1992": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 87991,
+      "idh": 0.831
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 43995,
+      "idh": 0.661
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 21997,
+      "idh": 0.711
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 307971,
+      "idh": 0.641
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 43995,
+      "idh": 0.841
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 10998,
+      "idh": 0.601
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 109989,
+      "idh": 0.681
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 87991,
+      "idh": 0.781
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 65993,
+      "idh": 0.801
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 43995,
+      "idh": 0.861
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 54994,
+      "idh": 0.871
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 32996,
+      "idh": 0.741
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 54994,
+      "idh": 0.631
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 87991,
+      "idh": 0.651
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 153985,
+      "idh": 0.861
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 98990,
+      "idh": 0.621
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 131987,
+      "idh": 0.641
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 98990,
+      "idh": 0.661
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 21997,
+      "idh": 0.751
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 65993,
+      "idh": 0.721
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 54994,
+      "idh": 0.691
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 175983,
+      "idh": 0.721
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 17598,
+      "idh": 0.641
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 43995,
+      "idh": 0.681
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 54994,
+      "idh": 0.661
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 43995,
+      "idh": 0.611
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 65993,
+      "idh": 0.631
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 10998,
+      "idh": 0.761
+    }
+  ],
+  "1993": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 88814,
+      "idh": 0.834
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 44407,
+      "idh": 0.664
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 22203,
+      "idh": 0.714
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 310852,
+      "idh": 0.644
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 44407,
+      "idh": 0.844
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11101,
+      "idh": 0.604
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 111018,
+      "idh": 0.684
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 88814,
+      "idh": 0.784
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 66611,
+      "idh": 0.804
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 44407,
+      "idh": 0.864
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 55509,
+      "idh": 0.874
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 33305,
+      "idh": 0.744
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 55509,
+      "idh": 0.634
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 88814,
+      "idh": 0.654
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 155426,
+      "idh": 0.864
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 99916,
+      "idh": 0.624
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 133222,
+      "idh": 0.644
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 99916,
+      "idh": 0.664
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 22203,
+      "idh": 0.754
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 66611,
+      "idh": 0.724
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 55509,
+      "idh": 0.694
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 177629,
+      "idh": 0.724
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 17762,
+      "idh": 0.644
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 44407,
+      "idh": 0.684
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 55509,
+      "idh": 0.664
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 44407,
+      "idh": 0.614
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 66611,
+      "idh": 0.634
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11101,
+      "idh": 0.764
+    }
+  ],
+  "1994": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 89637,
+      "idh": 0.837
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 44818,
+      "idh": 0.667
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 22409,
+      "idh": 0.717
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 313732,
+      "idh": 0.647
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 44818,
+      "idh": 0.847
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11204,
+      "idh": 0.607
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 112047,
+      "idh": 0.687
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 89637,
+      "idh": 0.787
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 67228,
+      "idh": 0.807
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 44818,
+      "idh": 0.867
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 56023,
+      "idh": 0.877
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 33614,
+      "idh": 0.747
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 56023,
+      "idh": 0.637
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 89637,
+      "idh": 0.657
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 156866,
+      "idh": 0.867
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 100842,
+      "idh": 0.627
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 134456,
+      "idh": 0.647
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 100842,
+      "idh": 0.667
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 22409,
+      "idh": 0.757
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 67228,
+      "idh": 0.727
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 56023,
+      "idh": 0.697
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 179275,
+      "idh": 0.727
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 17927,
+      "idh": 0.647
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 44818,
+      "idh": 0.687
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 56023,
+      "idh": 0.667
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 44818,
+      "idh": 0.617
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 67228,
+      "idh": 0.637
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11204,
+      "idh": 0.767
+    }
+  ],
+  "1995": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 90461,
+      "idh": 0.84
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 45230,
+      "idh": 0.67
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 22615,
+      "idh": 0.72
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 316613,
+      "idh": 0.65
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 45230,
+      "idh": 0.85
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11307,
+      "idh": 0.61
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 113076,
+      "idh": 0.69
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 90461,
+      "idh": 0.79
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 67845,
+      "idh": 0.81
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 45230,
+      "idh": 0.87
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 56538,
+      "idh": 0.88
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 33922,
+      "idh": 0.75
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 56538,
+      "idh": 0.64
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 90461,
+      "idh": 0.66
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 158306,
+      "idh": 0.87
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 101768,
+      "idh": 0.63
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 135691,
+      "idh": 0.65
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 101768,
+      "idh": 0.67
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 22615,
+      "idh": 0.76
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 67845,
+      "idh": 0.73
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 56538,
+      "idh": 0.7
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 180922,
+      "idh": 0.73
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 18092,
+      "idh": 0.65
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 45230,
+      "idh": 0.69
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 56538,
+      "idh": 0.67
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 45230,
+      "idh": 0.62
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 67845,
+      "idh": 0.64
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11307,
+      "idh": 0.77
+    }
+  ],
+  "1996": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 91284,
+      "idh": 0.843
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 45642,
+      "idh": 0.673
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 22821,
+      "idh": 0.723
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 319494,
+      "idh": 0.653
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 45642,
+      "idh": 0.853
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11410,
+      "idh": 0.613
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 114105,
+      "idh": 0.693
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 91284,
+      "idh": 0.793
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 68463,
+      "idh": 0.813
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 45642,
+      "idh": 0.873
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 57052,
+      "idh": 0.883
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 34231,
+      "idh": 0.753
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 57052,
+      "idh": 0.643
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 91284,
+      "idh": 0.663
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 159747,
+      "idh": 0.873
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 102694,
+      "idh": 0.633
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 136926,
+      "idh": 0.653
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 102694,
+      "idh": 0.673
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 22821,
+      "idh": 0.763
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 68463,
+      "idh": 0.733
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 57052,
+      "idh": 0.703
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 182568,
+      "idh": 0.733
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 18256,
+      "idh": 0.653
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 45642,
+      "idh": 0.693
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 57052,
+      "idh": 0.673
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 45642,
+      "idh": 0.623
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 68463,
+      "idh": 0.643
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11410,
+      "idh": 0.773
+    }
+  ],
+  "1997": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 92107,
+      "idh": 0.846
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 46053,
+      "idh": 0.676
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 23026,
+      "idh": 0.726
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 322374,
+      "idh": 0.656
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 46053,
+      "idh": 0.856
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11513,
+      "idh": 0.616
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 115133,
+      "idh": 0.696
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 92107,
+      "idh": 0.796
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 69080,
+      "idh": 0.816
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 46053,
+      "idh": 0.876
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 57566,
+      "idh": 0.886
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 34540,
+      "idh": 0.756
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 57566,
+      "idh": 0.646
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 92107,
+      "idh": 0.666
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 161187,
+      "idh": 0.876
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 103620,
+      "idh": 0.636
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 138160,
+      "idh": 0.656
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 103620,
+      "idh": 0.676
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 23026,
+      "idh": 0.766
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 69080,
+      "idh": 0.736
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 57566,
+      "idh": 0.706
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 184214,
+      "idh": 0.736
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 18421,
+      "idh": 0.656
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 46053,
+      "idh": 0.696
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 57566,
+      "idh": 0.676
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 46053,
+      "idh": 0.626
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 69080,
+      "idh": 0.646
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11513,
+      "idh": 0.776
+    }
+  ],
+  "1998": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 92930,
+      "idh": 0.849
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 46465,
+      "idh": 0.679
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 23232,
+      "idh": 0.729
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 325255,
+      "idh": 0.659
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 46465,
+      "idh": 0.859
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11616,
+      "idh": 0.619
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 116162,
+      "idh": 0.699
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 92930,
+      "idh": 0.799
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 69697,
+      "idh": 0.819
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 46465,
+      "idh": 0.879
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 58081,
+      "idh": 0.889
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 34848,
+      "idh": 0.759
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 58081,
+      "idh": 0.649
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 92930,
+      "idh": 0.669
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 162627,
+      "idh": 0.879
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 104546,
+      "idh": 0.639
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 139395,
+      "idh": 0.659
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 104546,
+      "idh": 0.679
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 23232,
+      "idh": 0.769
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 69697,
+      "idh": 0.739
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 58081,
+      "idh": 0.709
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 185860,
+      "idh": 0.739
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 18586,
+      "idh": 0.659
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 46465,
+      "idh": 0.699
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 58081,
+      "idh": 0.679
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 46465,
+      "idh": 0.629
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 69697,
+      "idh": 0.649
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11616,
+      "idh": 0.779
+    }
+  ],
+  "1999": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 93753,
+      "idh": 0.852
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 46876,
+      "idh": 0.682
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 23438,
+      "idh": 0.732
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 328135,
+      "idh": 0.662
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 46876,
+      "idh": 0.862
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11719,
+      "idh": 0.622
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 117191,
+      "idh": 0.702
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 93753,
+      "idh": 0.802
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 70314,
+      "idh": 0.822
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 46876,
+      "idh": 0.882
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 58595,
+      "idh": 0.892
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 35157,
+      "idh": 0.762
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 58595,
+      "idh": 0.652
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 93753,
+      "idh": 0.672
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 164067,
+      "idh": 0.882
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 105472,
+      "idh": 0.642
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 140629,
+      "idh": 0.662
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 105472,
+      "idh": 0.682
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 23438,
+      "idh": 0.772
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 70314,
+      "idh": 0.742
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 58595,
+      "idh": 0.712
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 187506,
+      "idh": 0.742
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 18750,
+      "idh": 0.662
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 46876,
+      "idh": 0.702
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 58595,
+      "idh": 0.682
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 46876,
+      "idh": 0.632
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 70314,
+      "idh": 0.652
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11719,
+      "idh": 0.782
+    }
+  ],
+  "2000": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 94576,
+      "idh": 0.855
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 47288,
+      "idh": 0.685
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 23644,
+      "idh": 0.735
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 331016,
+      "idh": 0.665
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 47288,
+      "idh": 0.865
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11822,
+      "idh": 0.625
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 118220,
+      "idh": 0.705
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 94576,
+      "idh": 0.805
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 70932,
+      "idh": 0.825
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 47288,
+      "idh": 0.885
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 59110,
+      "idh": 0.895
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 35466,
+      "idh": 0.765
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 59110,
+      "idh": 0.655
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 94576,
+      "idh": 0.675
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 165508,
+      "idh": 0.885
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 106398,
+      "idh": 0.645
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 141864,
+      "idh": 0.665
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 106398,
+      "idh": 0.685
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 23644,
+      "idh": 0.775
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 70932,
+      "idh": 0.745
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 59110,
+      "idh": 0.715
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 189152,
+      "idh": 0.745
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 18915,
+      "idh": 0.665
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 47288,
+      "idh": 0.705
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 59110,
+      "idh": 0.685
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 47288,
+      "idh": 0.635
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 70932,
+      "idh": 0.655
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11822,
+      "idh": 0.785
+    }
+  ],
+  "2001": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 95399,
+      "idh": 0.858
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 47699,
+      "idh": 0.688
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 23849,
+      "idh": 0.738
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 333897,
+      "idh": 0.668
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 47699,
+      "idh": 0.868
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 11924,
+      "idh": 0.628
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 119248,
+      "idh": 0.708
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 95399,
+      "idh": 0.808
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 71549,
+      "idh": 0.828
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 47699,
+      "idh": 0.888
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 59624,
+      "idh": 0.898
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 35774,
+      "idh": 0.768
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 59624,
+      "idh": 0.658
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 95399,
+      "idh": 0.678
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 166948,
+      "idh": 0.888
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 107324,
+      "idh": 0.648
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 143098,
+      "idh": 0.668
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 107324,
+      "idh": 0.688
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 23849,
+      "idh": 0.778
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 71549,
+      "idh": 0.748
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 59624,
+      "idh": 0.718
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 190798,
+      "idh": 0.748
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 19079,
+      "idh": 0.668
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 47699,
+      "idh": 0.708
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 59624,
+      "idh": 0.688
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 47699,
+      "idh": 0.638
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 71549,
+      "idh": 0.658
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 11924,
+      "idh": 0.788
+    }
+  ],
+  "2002": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 96222,
+      "idh": 0.861
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 48111,
+      "idh": 0.691
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 24055,
+      "idh": 0.741
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 336777,
+      "idh": 0.671
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 48111,
+      "idh": 0.871
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12027,
+      "idh": 0.631
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 120277,
+      "idh": 0.711
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 96222,
+      "idh": 0.811
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 72166,
+      "idh": 0.831
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 48111,
+      "idh": 0.891
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 60138,
+      "idh": 0.901
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 36083,
+      "idh": 0.771
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 60138,
+      "idh": 0.661
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 96222,
+      "idh": 0.681
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 168388,
+      "idh": 0.891
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 108249,
+      "idh": 0.651
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 144333,
+      "idh": 0.671
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 108249,
+      "idh": 0.691
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 24055,
+      "idh": 0.781
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 72166,
+      "idh": 0.751
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 60138,
+      "idh": 0.721
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 192444,
+      "idh": 0.751
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 19244,
+      "idh": 0.671
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 48111,
+      "idh": 0.711
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 60138,
+      "idh": 0.691
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 48111,
+      "idh": 0.641
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 72166,
+      "idh": 0.661
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12027,
+      "idh": 0.791
+    }
+  ],
+  "2003": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 97045,
+      "idh": 0.864
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 48522,
+      "idh": 0.694
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 24261,
+      "idh": 0.744
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 339658,
+      "idh": 0.674
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 48522,
+      "idh": 0.874
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12130,
+      "idh": 0.634
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 121306,
+      "idh": 0.714
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 97045,
+      "idh": 0.814
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 72783,
+      "idh": 0.834
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 48522,
+      "idh": 0.894
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 60653,
+      "idh": 0.904
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 36391,
+      "idh": 0.774
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 60653,
+      "idh": 0.664
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 97045,
+      "idh": 0.684
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 169829,
+      "idh": 0.894
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 109175,
+      "idh": 0.654
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 145567,
+      "idh": 0.674
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 109175,
+      "idh": 0.694
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 24261,
+      "idh": 0.784
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 72783,
+      "idh": 0.754
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 60653,
+      "idh": 0.724
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 194090,
+      "idh": 0.754
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 19409,
+      "idh": 0.674
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 48522,
+      "idh": 0.714
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 60653,
+      "idh": 0.694
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 48522,
+      "idh": 0.644
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 72783,
+      "idh": 0.664
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12130,
+      "idh": 0.794
+    }
+  ],
+  "2004": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 97868,
+      "idh": 0.867
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 48934,
+      "idh": 0.697
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 24467,
+      "idh": 0.747
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 342538,
+      "idh": 0.677
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 48934,
+      "idh": 0.877
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12233,
+      "idh": 0.637
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 122335,
+      "idh": 0.717
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 97868,
+      "idh": 0.817
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 73401,
+      "idh": 0.837
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 48934,
+      "idh": 0.897
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 61167,
+      "idh": 0.907
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 36700,
+      "idh": 0.777
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 61167,
+      "idh": 0.667
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 97868,
+      "idh": 0.687
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 171269,
+      "idh": 0.897
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 110101,
+      "idh": 0.657
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 146802,
+      "idh": 0.677
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 110101,
+      "idh": 0.697
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 24467,
+      "idh": 0.787
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 73401,
+      "idh": 0.757
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 61167,
+      "idh": 0.727
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 195736,
+      "idh": 0.757
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 19573,
+      "idh": 0.677
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 48934,
+      "idh": 0.717
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 61167,
+      "idh": 0.697
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 48934,
+      "idh": 0.647
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 73401,
+      "idh": 0.667
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12233,
+      "idh": 0.797
+    }
+  ],
+  "2005": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 98691,
+      "idh": 0.87
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 49345,
+      "idh": 0.7
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 24672,
+      "idh": 0.75
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 345419,
+      "idh": 0.68
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 49345,
+      "idh": 0.88
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12336,
+      "idh": 0.64
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 123364,
+      "idh": 0.72
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 98691,
+      "idh": 0.82
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 74018,
+      "idh": 0.84
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 49345,
+      "idh": 0.9
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 61682,
+      "idh": 0.91
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 37009,
+      "idh": 0.78
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 61682,
+      "idh": 0.67
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 98691,
+      "idh": 0.69
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 172709,
+      "idh": 0.9
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 111027,
+      "idh": 0.66
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 148036,
+      "idh": 0.68
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 111027,
+      "idh": 0.7
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 24672,
+      "idh": 0.79
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 74018,
+      "idh": 0.76
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 61682,
+      "idh": 0.73
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 197382,
+      "idh": 0.76
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 19738,
+      "idh": 0.68
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 49345,
+      "idh": 0.72
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 61682,
+      "idh": 0.7
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 49345,
+      "idh": 0.65
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 74018,
+      "idh": 0.67
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12336,
+      "idh": 0.8
+    }
+  ],
+  "2006": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 99514,
+      "idh": 0.873
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 49757,
+      "idh": 0.703
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 24878,
+      "idh": 0.753
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 348299,
+      "idh": 0.683
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 49757,
+      "idh": 0.883
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12439,
+      "idh": 0.643
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 124392,
+      "idh": 0.723
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 99514,
+      "idh": 0.823
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 74635,
+      "idh": 0.843
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 49757,
+      "idh": 0.903
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 62196,
+      "idh": 0.913
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 37317,
+      "idh": 0.783
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 62196,
+      "idh": 0.673
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 99514,
+      "idh": 0.693
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 174149,
+      "idh": 0.903
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 111953,
+      "idh": 0.663
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 149271,
+      "idh": 0.683
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 111953,
+      "idh": 0.703
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 24878,
+      "idh": 0.793
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 74635,
+      "idh": 0.763
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 62196,
+      "idh": 0.733
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 199028,
+      "idh": 0.763
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 19902,
+      "idh": 0.683
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 49757,
+      "idh": 0.723
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 62196,
+      "idh": 0.703
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 49757,
+      "idh": 0.653
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 74635,
+      "idh": 0.673
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12439,
+      "idh": 0.803
+    }
+  ],
+  "2007": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 100337,
+      "idh": 0.876
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 50168,
+      "idh": 0.706
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 25084,
+      "idh": 0.756
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 351180,
+      "idh": 0.686
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 50168,
+      "idh": 0.886
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12542,
+      "idh": 0.646
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 125421,
+      "idh": 0.726
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 100337,
+      "idh": 0.826
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 75252,
+      "idh": 0.846
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 50168,
+      "idh": 0.906
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 62710,
+      "idh": 0.916
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 37626,
+      "idh": 0.786
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 62710,
+      "idh": 0.676
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 100337,
+      "idh": 0.696
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 175590,
+      "idh": 0.906
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 112879,
+      "idh": 0.666
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 150505,
+      "idh": 0.686
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 112879,
+      "idh": 0.706
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 25084,
+      "idh": 0.796
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 75252,
+      "idh": 0.766
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 62710,
+      "idh": 0.736
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 200674,
+      "idh": 0.766
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 20067,
+      "idh": 0.686
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 50168,
+      "idh": 0.726
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 62710,
+      "idh": 0.706
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 50168,
+      "idh": 0.656
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 75252,
+      "idh": 0.676
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12542,
+      "idh": 0.806
+    }
+  ],
+  "2008": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 101160,
+      "idh": 0.879
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 50580,
+      "idh": 0.709
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 25290,
+      "idh": 0.759
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 354061,
+      "idh": 0.689
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 50580,
+      "idh": 0.889
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12645,
+      "idh": 0.649
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 126450,
+      "idh": 0.729
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 101160,
+      "idh": 0.829
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 75870,
+      "idh": 0.849
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 50580,
+      "idh": 0.909
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 63225,
+      "idh": 0.919
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 37935,
+      "idh": 0.789
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 63225,
+      "idh": 0.679
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 101160,
+      "idh": 0.699
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 177030,
+      "idh": 0.909
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 113805,
+      "idh": 0.669
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 151740,
+      "idh": 0.689
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 113805,
+      "idh": 0.709
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 25290,
+      "idh": 0.799
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 75870,
+      "idh": 0.769
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 63225,
+      "idh": 0.739
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 202320,
+      "idh": 0.769
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 20232,
+      "idh": 0.689
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 50580,
+      "idh": 0.729
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 63225,
+      "idh": 0.709
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 50580,
+      "idh": 0.659
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 75870,
+      "idh": 0.679
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12645,
+      "idh": 0.809
+    }
+  ],
+  "2009": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 101983,
+      "idh": 0.882
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 50991,
+      "idh": 0.712
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 25495,
+      "idh": 0.762
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 356941,
+      "idh": 0.692
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 50991,
+      "idh": 0.892
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 12747,
+      "idh": 0.652
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 127479,
+      "idh": 0.732
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 101983,
+      "idh": 0.832
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 76487,
+      "idh": 0.852
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 50991,
+      "idh": 0.912
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 63739,
+      "idh": 0.922
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 38243,
+      "idh": 0.792
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 63739,
+      "idh": 0.682
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 101983,
+      "idh": 0.702
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 178470,
+      "idh": 0.912
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 114731,
+      "idh": 0.672
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 152975,
+      "idh": 0.692
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 114731,
+      "idh": 0.712
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 25495,
+      "idh": 0.802
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 76487,
+      "idh": 0.772
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 63739,
+      "idh": 0.742
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 203966,
+      "idh": 0.772
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 20396,
+      "idh": 0.692
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 50991,
+      "idh": 0.732
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 63739,
+      "idh": 0.712
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 50991,
+      "idh": 0.662
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 76487,
+      "idh": 0.682
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 12747,
+      "idh": 0.812
+    }
+  ],
+  "2023": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 113505,
+      "idh": 0.924
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 56752,
+      "idh": 0.754
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 28376,
+      "idh": 0.804
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 397270,
+      "idh": 0.734
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 56752,
+      "idh": 0.934
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 14188,
+      "idh": 0.694
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 141882,
+      "idh": 0.774
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 113505,
+      "idh": 0.874
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 85129,
+      "idh": 0.894
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 56752,
+      "idh": 0.954
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 70941,
+      "idh": 0.964
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 42564,
+      "idh": 0.834
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 70941,
+      "idh": 0.724
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 113505,
+      "idh": 0.744
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 198635,
+      "idh": 0.954
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 127693,
+      "idh": 0.714
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 170258,
+      "idh": 0.734
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 127693,
+      "idh": 0.754
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 28376,
+      "idh": 0.844
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 85129,
+      "idh": 0.814
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 70941,
+      "idh": 0.784
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 227011,
+      "idh": 0.814
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 22701,
+      "idh": 0.734
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 56752,
+      "idh": 0.774
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 70941,
+      "idh": 0.754
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 56752,
+      "idh": 0.704
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 85129,
+      "idh": 0.724
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 14188,
+      "idh": 0.854
+    }
+  ],
+  "2024": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 114328,
+      "idh": 0.927
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 57164,
+      "idh": 0.757
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 28582,
+      "idh": 0.807
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 400150,
+      "idh": 0.737
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 57164,
+      "idh": 0.937
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 14291,
+      "idh": 0.697
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 142910,
+      "idh": 0.777
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 114328,
+      "idh": 0.877
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 85746,
+      "idh": 0.897
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 57164,
+      "idh": 0.957
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 71455,
+      "idh": 0.967
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 42873,
+      "idh": 0.837
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 71455,
+      "idh": 0.727
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 114328,
+      "idh": 0.747
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 200075,
+      "idh": 0.957
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 128619,
+      "idh": 0.717
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 171493,
+      "idh": 0.737
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 128619,
+      "idh": 0.757
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 28582,
+      "idh": 0.847
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 85746,
+      "idh": 0.817
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 71455,
+      "idh": 0.787
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 228657,
+      "idh": 0.817
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 22865,
+      "idh": 0.737
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 57164,
+      "idh": 0.777
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 71455,
+      "idh": 0.757
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 57164,
+      "idh": 0.707
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 85746,
+      "idh": 0.727
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 14291,
+      "idh": 0.857
+    }
+  ],
+  "2025": [
+    {
+      "nome": "Águas Claras",
+      "lat": -15.84,
+      "lng": -48.02,
+      "populacao": 115151,
+      "idh": 0.93
+    },
+    {
+      "nome": "Brazlândia",
+      "lat": -15.66,
+      "lng": -48.2,
+      "populacao": 57575,
+      "idh": 0.76
+    },
+    {
+      "nome": "Candangolândia",
+      "lat": -15.86,
+      "lng": -47.95,
+      "populacao": 28787,
+      "idh": 0.81
+    },
+    {
+      "nome": "Ceilândia",
+      "lat": -15.84,
+      "lng": -48.1,
+      "populacao": 403031,
+      "idh": 0.74
+    },
+    {
+      "nome": "Cruzeiro",
+      "lat": -15.78,
+      "lng": -47.94,
+      "populacao": 57575,
+      "idh": 0.94
+    },
+    {
+      "nome": "Fercal",
+      "lat": -15.57,
+      "lng": -47.87,
+      "populacao": 14393,
+      "idh": 0.7
+    },
+    {
+      "nome": "Gama",
+      "lat": -16.02,
+      "lng": -48.06,
+      "populacao": 143939,
+      "idh": 0.78
+    },
+    {
+      "nome": "Guará",
+      "lat": -15.83,
+      "lng": -47.98,
+      "populacao": 115151,
+      "idh": 0.88
+    },
+    {
+      "nome": "Jardim Botânico",
+      "lat": -15.87,
+      "lng": -47.84,
+      "populacao": 86363,
+      "idh": 0.9
+    },
+    {
+      "nome": "Lago Norte",
+      "lat": -15.72,
+      "lng": -47.83,
+      "populacao": 57575,
+      "idh": 0.96
+    },
+    {
+      "nome": "Lago Sul",
+      "lat": -15.83,
+      "lng": -47.87,
+      "populacao": 71969,
+      "idh": 0.97
+    },
+    {
+      "nome": "Núcleo Bandeirante",
+      "lat": -15.87,
+      "lng": -47.97,
+      "populacao": 43181,
+      "idh": 0.84
+    },
+    {
+      "nome": "Paranoá",
+      "lat": -15.78,
+      "lng": -47.78,
+      "populacao": 71969,
+      "idh": 0.73
+    },
+    {
+      "nome": "Planaltina",
+      "lat": -15.45,
+      "lng": -47.61,
+      "populacao": 115151,
+      "idh": 0.75
+    },
+    {
+      "nome": "Plano Piloto",
+      "lat": -15.78,
+      "lng": -47.93,
+      "populacao": 201515,
+      "idh": 0.96
+    },
+    {
+      "nome": "Recanto das Emas",
+      "lat": -15.9,
+      "lng": -48.06,
+      "populacao": 129545,
+      "idh": 0.72
+    },
+    {
+      "nome": "Samambaia",
+      "lat": -15.86,
+      "lng": -48.08,
+      "populacao": 172727,
+      "idh": 0.74
+    },
+    {
+      "nome": "Santa Maria",
+      "lat": -16.0,
+      "lng": -47.98,
+      "populacao": 129545,
+      "idh": 0.76
+    },
+    {
+      "nome": "SIA",
+      "lat": -15.8,
+      "lng": -47.95,
+      "populacao": 28787,
+      "idh": 0.85
+    },
+    {
+      "nome": "Sobradinho",
+      "lat": -15.65,
+      "lng": -47.79,
+      "populacao": 86363,
+      "idh": 0.82
+    },
+    {
+      "nome": "Sobradinho II",
+      "lat": -15.66,
+      "lng": -47.8,
+      "populacao": 71969,
+      "idh": 0.79
+    },
+    {
+      "nome": "Taguatinga",
+      "lat": -15.83,
+      "lng": -48.05,
+      "populacao": 230303,
+      "idh": 0.82
+    },
+    {
+      "nome": "Varjão",
+      "lat": -15.72,
+      "lng": -47.88,
+      "populacao": 23030,
+      "idh": 0.74
+    },
+    {
+      "nome": "Riacho Fundo I",
+      "lat": -15.88,
+      "lng": -48.02,
+      "populacao": 57575,
+      "idh": 0.78
+    },
+    {
+      "nome": "Riacho Fundo II",
+      "lat": -15.91,
+      "lng": -48.05,
+      "populacao": 71969,
+      "idh": 0.76
+    },
+    {
+      "nome": "Santo Antônio do Descoberto",
+      "lat": -15.94,
+      "lng": -48.26,
+      "populacao": 57575,
+      "idh": 0.71
+    },
+    {
+      "nome": "São Sebastião",
+      "lat": -15.9,
+      "lng": -47.77,
+      "populacao": 86363,
+      "idh": 0.73
+    },
+    {
+      "nome": "Vila Planalto",
+      "lat": -15.8,
+      "lng": -47.86,
+      "populacao": 14393,
+      "idh": 0.86
+    }
+  ]
+}

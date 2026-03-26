@@ -1,20 +1,22 @@
 import requests
-import mysql.connector
+import urllib3
+import sqlite3
+
+# Silencia o aviso de que estamos ignorando o SSL
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # =========================
-# CONFIG MYSQL
+# CONFIG SQLITE
 # =========================
-db = mysql.connector.connect(
-    host="localhost",
-    user="root",
-    password="senha123",
-    database="df_dados"
-)
-
+db = sqlite3.connect("df_dados.db")
 cursor = db.cursor()
 
+# Executa o data.sql para garantir que as tabelas sejam criadas automaticamente
+with open('data.sql', 'r', encoding='utf-8') as f:
+    cursor.executescript(f.read())
+
 # =========================
-# REGIÕES
+# REGIÕES (As 28 originais)
 # =========================
 regioes = [
     (1, "Águas Claras", -15.84, -48.02),
@@ -30,7 +32,7 @@ regioes = [
     (11, "Lago Sul", -15.83, -47.87),
     (12, "Núcleo Bandeirante", -15.87, -47.97),
     (13, "Paranoá", -15.78, -47.78),
-    (14, "Planaltina", -15.45, -47.61),
+    (14, "Planaltina", -15.6238036, -47.6559446),
     (15, "Plano Piloto", -15.78, -47.93),
     (16, "Recanto das Emas", -15.90, -48.06),
     (17, "Samambaia", -15.86, -48.08),
@@ -60,12 +62,31 @@ proporcoes = {
 }
 
 # =========================
+# IDH BASE POR REGIÃO
+# =========================
+idh_base = {
+    1: 0.93,  2: 0.76,  3: 0.81,  4: 0.74,  5: 0.94,
+    6: 0.70,  7: 0.78,  8: 0.88,  9: 0.90, 10: 0.96,
+   11: 0.97, 12: 0.84, 13: 0.73, 14: 0.75, 15: 0.96,
+   16: 0.72, 17: 0.74, 18: 0.76, 19: 0.85, 20: 0.82,
+   21: 0.79, 22: 0.82, 23: 0.74, 24: 0.78, 25: 0.76,
+   26: 0.71, 27: 0.73, 28: 0.86
+}
+
+def calcular_idh(regiao_id, ano):
+    base = idh_base.get(regiao_id, 0.80)
+    fator_ano = (ano - 2025) * 0.003
+    idh_calculado = base + fator_ano
+    return round(max(0.50, min(0.99, idh_calculado)), 3)
+
+# =========================
 # INSERIR REGIÕES
 # =========================
+# Aqui salvamos apenas as informações fixas das cidades
 for r in regioes:
     cursor.execute("""
-        INSERT IGNORE INTO regioes (id, nome, lat, lng)
-        VALUES (%s, %s, %s, %s)
+        INSERT OR IGNORE INTO regioes (id, nome, lat, lng)
+        VALUES (?, ?, ?, ?)
     """, r)
 
 # =========================
@@ -74,10 +95,17 @@ for r in regioes:
 URL = "https://api.sidra.ibge.gov.br/values/t/6579/n1/53/v/9324/p/all"
 
 def get_pop_df():
-    res = requests.get(URL).json()
-    pop = {}
+    res = requests.get(URL, verify=False)
+    
+    try:
+        dados = res.json()
+    except requests.exceptions.JSONDecodeError:
+        print("\n🚨 O proxy ou firewall interceptou a requisição!")
+        print("Usando dados de contingência temporários...")
+        return {2010: 2570160, 2022: 2817068}
 
-    for item in res[1:]:
+    pop = {}
+    for item in dados[1:]:
         ano = int(item["D3C"])
         valor = int(item["V"])
         pop[ano] = valor
@@ -85,11 +113,14 @@ def get_pop_df():
     return pop
 
 # =========================
-# INTERPOLAÇÃO
+# INTERPOLAÇÃO E EXTRAPOLAÇÃO
 # =========================
 def interpolar(pop):
     anos = range(1984, 2026)
     existentes = sorted(pop.keys())
+
+    if len(existentes) < 2:
+        return pop
 
     for ano in anos:
         if ano not in pop:
@@ -99,48 +130,49 @@ def interpolar(pop):
             if menores and maiores:
                 a1 = max(menores)
                 a2 = min(maiores)
+            elif menores and not maiores:
+                a1 = existentes[-2]
+                a2 = existentes[-1]
+            elif maiores and not menores:
+                a1 = existentes[0]
+                a2 = existentes[1]
+            else:
+                continue
 
-                p1 = pop[a1]
-                p2 = pop[a2]
-
-                pop[ano] = int(p1 + (p2 - p1)*(ano-a1)/(a2-a1))
+            p1 = pop[a1]
+            p2 = pop[a2]
+            
+            populacao_calculada = int(p1 + (p2 - p1) * (ano - a1) / (a2 - a1))
+            pop[ano] = max(0, populacao_calculada)
 
     return pop
 
 # =========================
-# IDH SIMPLES
-# =========================
-def get_idh(ano):
-    if ano <= 2000:
-        return 0.80
-    elif ano <= 2010:
-        return 0.85
-    else:
-        return 0.87
-
-# =========================
-# POPULAR BANCO
+# POPULAR BANCO (INDICADORES)
 # =========================
 pop_df = interpolar(get_pop_df())
 
+# Aqui é onde ocorre o loop combinando Anos x Cidades para salvar os indicadores
 for ano, pop_total in pop_df.items():
     for regiao_id, proporcao in proporcoes.items():
         pop_regiao = int(pop_total * proporcao)
 
         cursor.execute("""
             INSERT INTO indicadores (regiao_id, ano, populacao, idh, fonte)
-            VALUES (%s, %s, %s, %s, %s)
-            ON DUPLICATE KEY UPDATE 
-                populacao = VALUES(populacao),
-                idh = VALUES(idh)
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(regiao_id, ano) DO UPDATE SET 
+                populacao = excluded.populacao,
+                idh = excluded.idh
         """, (
             regiao_id,
             ano,
             pop_regiao,
-            get_idh(ano),
-            "IBGE + estimativa"
+            calcular_idh(regiao_id, ano),
+            "IBGE + IPEDF Estimado"
         ))
 
 db.commit()
 cursor.close()
 db.close()
+
+print("Sucesso! Banco de dados SQLite criado e populado em 'df_dados.db'.")

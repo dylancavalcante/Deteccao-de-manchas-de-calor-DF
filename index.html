@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>DICDF - Painel de Ilhas de Calor</title>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+  <div id="app-container">
+    
+    <aside id="main-sidebar">
+      <div class="brand-header">
+        <img src="/icones/logo.png" alt="Logo DICDF" class="brand-logo">
+        <h1 class="brand-name">DICDF</h1>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <button id="btn-cenarios" class="nav-btn active">🌿 Cenários</button>
+        <button id="btn-contexto" class="nav-btn">⏳ Contexto</button>
+        <button id="btn-particulas" class="nav-btn">💨 Partículas</button>
+        <button id="btn-satelite" class="nav-btn">🛰️ Satélite (STAC/WMS)</button>
+      </nav>
+    </aside>
+
+    <div id="map-wrapper">
+      <div id="map"></div>
+      <div id="deck-container"></div>
+    </div>
+
+    <aside id="resumo-sidebar" class="escondido">
+      <div class="resumo-header">
+        <h3>Contexto Histórico</h3>
+        <button id="fechar-resumo">X</button>
+      </div>
+      <div id="resumo-conteudo">
+        Selecione um ano na timeline para ver o resumo.
+      </div>
+    </aside>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

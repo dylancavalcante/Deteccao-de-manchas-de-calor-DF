@@ -1,21 +1,185 @@
-#map {
-  position: absolute;
-  width: 100%;
+/* ========================================= */
+/* CONFIGURAÇÕES GERAIS                      */
+/* ========================================= */
+html, body {
+  margin: 0;
+  padding: 0;
   height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
 }
 
-#deck-container {
-  background: transparent;
-  position: absolute;
+#app-container {
+  display: flex;
   width: 100%;
   height: 100%;
-  pointer-events: none; /* importante pra não travar o Leaflet */
-  z-index: 10;
+  position: relative;
 }
 
-#deck-container canvas {
+/* ========================================= */
+/* BARRA PRINCIPAL (ESQUERDA)                */
+/* ========================================= */
+#main-sidebar {
+  width: 220px;
+  background-color: #1e293b; /* Fundo escuro elegante para o painel */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+  z-index: 1002; /* Fica acima de tudo */
+}
+
+/* Área da Logo */
+.brand-header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: #0f172a; /* Topo um pouco mais escuro */
+  border-bottom: 2px solid #ea580c; /* Detalhe laranja */
+}
+
+.brand-logo {
+  width: 50px;
+  height: auto;
+  margin-right: 15px;
+}
+
+.brand-name {
+  color: #ea580c; /* Laranja DICDF */
+  font-size: 28px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* Botões de Navegação */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: #cbd5e1;
+  text-align: left;
+  padding: 15px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.nav-btn:hover {
+  background-color: #334155;
+  color: white;
+}
+
+/* Destaca a aba que está selecionada no momento */
+.nav-btn.active {
+  background-color: #334155;
+  color: #ea580c;
+  border-left: 4px solid #ea580c;
+  font-weight: bold;
+}
+
+/* ========================================= */
+/* BARRA DE RESUMO (DIREITA - PARA O CONTEXTO)*/
+/* ========================================= */
+#resumo-sidebar {
   position: absolute;
-  width: 100%;
+  top: 0;
+  right: 0;
+  width: 350px;
   height: 100%;
-  pointer-events: none;
+  background-color: white;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease-in-out;
+}
+
+#resumo-sidebar.escondido {
+  transform: translateX(100%);
+}
+
+.resumo-header {
+  background-color: #ea580c; /* Laranja acompanhando a marca */
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resumo-header h3 { margin: 0; font-size: 16px; }
+
+#fechar-resumo {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#resumo-conteudo {
+  padding: 25px;
+  overflow-y: auto;
+  flex-grow: 1;
+  color: #333;
+  line-height: 1.6;
+}
+
+#resumo-conteudo h2, #resumo-conteudo h3 { color: #ea580c; }
+
+/* ========================================= */
+/* O MAPA                                    */
+/* ========================================= */
+#map-wrapper {
+  flex-grow: 1; 
+  position: relative;
+}
+
+#map, #deck-container {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+}
+#map { z-index: 1; }
+#deck-container { pointer-events: none; z-index: 2; }
+
+/* ========================================= */
+/* GESTÃO DE ESTADO DAS ABAS (VISIBILIDADE)  */
+/* ========================================= */
+
+/* 1. Esconde a ferramenta de desenho se NÃO estiver em Cenários */
+body:not(.aba-cenarios) .leaflet-draw {
+  display: none !important;
+}
+
+/* 2. Esconde a Timeline se NÃO estiver em Contexto */
+body:not(.aba-contexto) .timeline-control {
+  display: none !important;
+}
+
+/* 3. Força a barra de resumo direita a desaparecer se sairmos do Contexto */
+body:not(.aba-contexto) #resumo-sidebar {
+  display: none !important;
+}
+
+/* 4. ESCONDE AS IMAGENS DO LANDSAT (Contexto) NA ABA CENÁRIOS */
+body:not(.aba-contexto) .leaflet-image-layer {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+body:not(.aba-contexto) .leaflet-tile-pane .leaflet-layer:nth-child(2) {
+  display: none !important;
+}
+
+/* 5. ESCONDE O MAPA DE CALOR DINÂMICO (Cenários) NA ABA CONTEXTO */
+body:not(.aba-cenarios) canvas.leaflet-heatmap-layer,
+body:not(.aba-cenarios) .leaflet-heatmap-layer {
+  display: none !important;
+  opacity: 0 !important;
 }

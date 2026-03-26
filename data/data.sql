@@ -1,21 +1,17 @@
-CREATE DATABASE df_dados;
-USE df_dados;
-
-CREATE TABLE regioes (
-    id INT PRIMARY KEY,
-    nome VARCHAR(100),
-    lat DOUBLE,
-    lng DOUBLE
+CREATE TABLE IF NOT EXISTS regioes (
+    id INTEGER PRIMARY KEY,
+    nome TEXT,
+    lat REAL,
+    lng REAL
 );
 
-CREATE TABLE indicadores (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    regiao_id INT,
-    ano INT,
-    populacao INT,
-    idh FLOAT,
-    fonte VARCHAR(50),
-
+CREATE TABLE IF NOT EXISTS indicadores (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    regiao_id INTEGER,
+    ano INTEGER,
+    populacao INTEGER,
+    idh REAL,
+    fonte TEXT,
     FOREIGN KEY (regiao_id) REFERENCES regioes(id),
     UNIQUE (regiao_id, ano)
 );
